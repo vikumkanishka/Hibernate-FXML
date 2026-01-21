@@ -8,8 +8,8 @@ import org.hibernate.cfg.Configuration;
 public class Main {
     public static void main(String[] args) {
         Student student = new Student();
-        student.setId(1);
-        student.setName("John Doe");
+        student.setId(3);
+        student.setName("ShakaBoom");
         student.setAge("20");
 
         Configuration configuration = new Configuration();
@@ -22,7 +22,11 @@ public class Main {
 
         Transaction transaction = session.beginTransaction();
 
-        session.persist(student);
+//        session.persist(student);
+
+//        session.remove(student);
+
+        session.remove(session.find(Student.class,"1"));
 
         transaction.commit();
     }
