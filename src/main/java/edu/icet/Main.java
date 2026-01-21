@@ -15,6 +15,7 @@ public class Main {
 
 
         Configuration configuration = new Configuration();
+        configuration.addAnnotatedClass(edu.icet.Student.class);
         configuration.configure("hibernate.cfg.xml");
 
         SessionFactory factory = configuration.buildSessionFactory();
