@@ -29,5 +29,8 @@ public class Main {
         session.remove(session.find(Student.class,"1"));
 
         transaction.commit();
+
+        session.close();
+        factory.close();
     }
 }
