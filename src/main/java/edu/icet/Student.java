@@ -9,10 +9,11 @@ import jakarta.persistence.Id;
 public class Student{
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
     private String name;
     private String age;
+
+
     public Integer getId() {
         return id;
     }
